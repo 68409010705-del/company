@@ -1,0 +1,8 @@
+{
+  "name": "Minimalist QR Check-In",
+  "description": "ระบบสแกน QR Code เช็คชื่อพนักงานเข้าออก สไตล์มินิมอล พร้อมรายงานสรุปเรียลไทม์",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
